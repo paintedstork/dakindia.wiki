@@ -1,5 +1,4 @@
-These are the four visualisations created from eBird data for the following era. 
-This is based on the methods followed in a paper that appeared in Current Science on the digitally accessible knowledge of birds of India.
+These visualisations created using eBird data based on the methods followed in a paper that appeared in Current Science on the digitally accessible knowledge of birds of India.
 
 [Digital Accessible Knowledge of the birds of India: characterizing gaps in time and space by A. Townsend Peterson, R. Suresh Kumar, Manoj V. Nair and Gautam Talukdar](http://www.currentscience.ac.in/Volumes/115/01/0035.pdf)
 
