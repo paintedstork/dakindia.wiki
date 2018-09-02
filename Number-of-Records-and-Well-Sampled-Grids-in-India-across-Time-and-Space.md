@@ -1,4 +1,4 @@
-These visualisations created using eBird data based on the methods followed in a paper that appeared in Current Science on the digitally accessible knowledge of birds of India.
+These visualisations created using eBird data are based on the methods followed in a paper that appeared in Current Science on the digitally accessible knowledge of birds of India.
 
 [Digital Accessible Knowledge of the birds of India: characterizing gaps in time and space by A. Townsend Peterson, R. Suresh Kumar, Manoj V. Nair and Gautam Talukdar](http://www.currentscience.ac.in/Volumes/115/01/0035.pdf)
 
@@ -9,15 +9,17 @@ across the country both prior to 1980 and after 2000, in an attempt to develop e
 change resulting from global climate change. They found good coverage of the country by well-inventoried
 areas after 2000, but almost no coverage prior to 1980. 
 
-In these scripts, the same logic to find well sampled grids are run at a resolution of 0.5 degree on the latest eBird data (maps generated with data upto May 2018). The four distinct eras we use are listed below. 
-
-Disclaimer: The code has not been reviewed by the authors of the article and hence any errors, in understanding or in the scripts, is not surprising and should just be solved. 
+In these scripts, the same logic to used to find well-sampled grids, run with a resolution of 0.5 degree, on the latest eBird data (maps generated with data upto May 2018). Four distinct eras were used to assess the completeness of eBird inventory in space and time. 
 
 # FOUR DISTINCT ERAS
 * 1800-1980: Listing of birds nearly unknown. Random observations and collecting specimens being the usual strategy. 
 * 1980-2000: A few monitoring programs with focus on listing started, some locally, a couple of them nationally.
 * 2000-2010: Knowledge available digitally in different sources, and can potentially be processed to upload into eBird
 * 2010-2018 (May): India adopted eBird after 2014.
+
+
+Disclaimer: The code has not been reviewed by the authors of the article and hence any errors, in understanding or in the scripts, is not surprising and should just be solved. 
+
 
 # Number of records
 ### 1800-1980: 
