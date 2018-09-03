@@ -42,7 +42,7 @@ Disclaimer: The code has not been reviewed by the authors of the article and hen
 ![](https://github.com/paintedstork/dakindia/blob/master/Well_Sampled_2010_2018.png)
 
 ## Appendix: Methods
-* What is well-sampled grids/cells ?
+* What are well-sampled grids/cells ?
 As per Peterson et al. (2018) [See the reference for details of methodology]
 Calculate the number of records available (m) for each grid cell, the number of species known (Sobs) from each grid cell (i.e. the set of species for which actual records exist from the grid cell), and the numbers of species known from one (Q1) and two (Q2) daily records (i.e. species that are known from the grid cell from a record on a single day or on exactly two days) from each grid cell. From these quantities, calculate the expected number of species using the following equation
 [TBC]
